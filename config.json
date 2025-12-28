@@ -1,0 +1,31 @@
+{
+    "save": true,
+  "det": {
+    "infer_threads": -1,
+    "model_path": "models/PP-OCRv5_mobile_det",
+    "padding": 0,
+    "max_side_len": 768,
+    "box_thres": 0.5,
+    "bitmap_thres": 0.3,
+    "unclip_ratio": 2.0,
+    "fp16": true,
+    "use_vulkan_compute": true,
+    "use_fp16_packed": true,
+    "use_fp16_storage": true
+  },
+    "cls": {
+        "infer_threads": 1,
+        "reco_threads": -1,
+        "model_path": "models/ch_ppocr_mobile_v2.0_cls_infer",
+        "enable": true,
+        "most_angle": true,
+        "fp16": false
+    },
+    "rec": {
+        "infer_threads": 1,
+        "reco_threads": -1,
+        "model_path": "models/PP-OCRv5_mobile_rec",
+        "keys_path": "models/ppocr_keys_v5.txt",
+        "fp16": false
+    }
+}
